@@ -21,7 +21,7 @@
   </tr>
   <tr>
     <td width="52%">
-      <a href="https://agente-citas-telegram.onrender.com/panel/?demo"><img src="assets/agente-citas.jpg" alt="Panel de recepción del agente de citas en modo demo"></a>
+      <a href="https://agente-citas-telegram.onrender.com"><img src="assets/agente-citas.jpg" alt="Web de la clínica ficticia del agente de citas, con una conversación de ejemplo en la que el asistente ofrece horas y muestra la cita"></a>
     </td>
     <td width="48%">
       <h3>Agente de citas con IA</h3>
@@ -29,7 +29,7 @@
       <img src="https://img.shields.io/badge/TypeScript-14171e?style=flat-square&logo=typescript&logoColor=cbd2de" alt="TypeScript">
       <img src="https://img.shields.io/badge/Laravel-14171e?style=flat-square&logo=laravel&logoColor=cbd2de" alt="Laravel">
       <img src="https://img.shields.io/badge/OpenAPI-14171e?style=flat-square&logo=openapiinitiative&logoColor=cbd2de" alt="OpenAPI">
-      <p>Asistente para un centro médico ficticio que atiende por Telegram y por chat web, reserva y cancela citas con herramientas y pasa la conversación a una persona cuando hace falta.</p>
+      <p>Asistente para un centro médico ficticio que atiende por Telegram y por chat web. Consulta, reserva, cambia y cancela citas con herramientas: la IA propone y el paciente confirma con un botón. Si hace falta, pasa la conversación a una persona.</p>
       <a href="https://agente-citas-telegram.onrender.com">Demo</a> · <a href="https://agente-citas-telegram.onrender.com/panel/?demo">Panel (demo)</a> · <a href="https://t.me/turnos_demobot">Telegram</a> · <a href="https://github.com/robertorayo/agente-citas-telegram">Código</a>
     </td>
   </tr>
