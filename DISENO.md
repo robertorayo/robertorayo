@@ -13,3 +13,13 @@
 - **Lenguajes (`assets/lenguajes.svg`):** tarjeta propia generada por `scripts/lenguajes.py`, que suma los bytes por lenguaje de los repositorios públicos propios (sin forks) con la API de GitHub. Linguist ya excluye `vendor/`. Es estática: para ponerla al día se vuelve a ejecutar el script y se hace commit. Se descartó gitskins.com por la misma razón que github-readme-stats (servicio externo) y una Action con commits automáticos a `main`.
 - **Contacto (`assets/contacto-*.svg`):** cápsulas monocromas con icono redondo, etiqueta y dato, generadas por `scripts/contacto.py`. El enlace va en el README, alrededor de cada imagen.
 - **Descartado:** estadísticas de github-readme-stats (poco fiables y cifras que no aportan), gráfico de contribuciones con serpiente (GitHub ya lo muestra en el perfil), versión clara de la cabecera, bocetos A (tarjetas 2×2) y B (solo texto y tabla) y la paleta azul y violeta del primer boceto C.
+
+## Diciembre de 2026
+
+- **Estilo uniforme:** el README mezclaba el banner redondeado con tablas de bordes rectos (GitHub no admite CSS y siempre dibuja así las tablas). Proyectos y stack pasan a tarjetas SVG con el mismo marco que el banner (`rx=16`, rejilla, brillo y borde blanco tenue), generadas por `scripts/tarjetas.py`.
+- **Proyectos:** una tarjeta por proyecto (`assets/proyecto-*.svg`) con la captura incrustada en base64, en filas alternas como antes. Dentro de un `<img>` un SVG no admite enlaces, así que los enlaces van debajo, en cápsulas (`assets/boton-*.svg`). Se eligió la opción A de las tres previsualizaciones.
+- **Etiquetas:** cápsulas oscuras con el icono y el borde del color de cada marca, iguales en proyectos y stack. Sustituyen a las insignias de shields.io (monocromas en proyectos y de color sólido `for-the-badge` en el stack). Los iconos son de Simple Icons, guardados en `scripts/iconos/`; lo que no tiene icono lleva un punto.
+- **Stack:** cuatro tarjetas (`assets/stack-*.svg`) de dos en dos con el mismo alto (la opción C). Esto reemplaza lo anterior de la rejilla 2×2 descartada solo para el stack; los proyectos siguen en filas.
+- **Sustituye** lo de noviembre sobre Proyectos y Stack (tablas con shields.io) y amplía la excepción de la paleta: el color de cada marca aparece en todas las etiquetas, no solo en el stack.
+- **Texto alternativo:** la descripción ya solo existe dentro de la imagen, así que el `alt` de cada tarjeta en el README repite el texto completo, las tecnologías y qué muestra la captura. Si cambia el texto en el script, hay que cambiarlo también ahí.
+- **Cambiar un texto:** se edita `scripts/tarjetas.py`, se vuelve a ejecutar y se hace commit de los SVG.
