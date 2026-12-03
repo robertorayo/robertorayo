@@ -34,10 +34,12 @@
 
 ## Stack
 
-<img src="assets/stack-frontend.svg" alt="Frontend: React, TypeScript, Vite, Tailwind CSS, HTML5, CSS, JavaScript y Three.js" width="49%">
-<img src="assets/stack-backend.svg" alt="Datos y backend: Node.js, PHP, Laravel, PostgreSQL, Supabase, SQL, Java, Hibernate y Python" width="49%">
-<img src="assets/stack-ia.svg" alt="IA y bots: modelos de lenguaje con herramientas y bots de Telegram con grammY" width="49%">
-<img src="assets/stack-herramientas.svg" alt="Herramientas: Git, GitHub Actions, Docker, Pest, Maven, JUnit, Vercel y Render" width="49%">
+<p>
+  <img src="assets/stack-frontend.svg" alt="Frontend: React, TypeScript, Vite, Tailwind CSS, HTML5, CSS, JavaScript y Three.js" width="49%">
+  <img src="assets/stack-backend.svg" alt="Datos y backend: Node.js, PHP, Laravel, PostgreSQL, Supabase, SQL, Java, Hibernate y Python" width="49%">
+  <img src="assets/stack-ia.svg" alt="IA y bots: modelos de lenguaje con herramientas y bots de Telegram con grammY" width="49%">
+  <img src="assets/stack-herramientas.svg" alt="Herramientas: Git, GitHub Actions, Docker, Pest, Maven, JUnit, Vercel y Render" width="49%">
+</p>
 
 <br>
 
