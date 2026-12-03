@@ -73,7 +73,8 @@ STACK = [
     ("herramientas", "Herramientas", ["Git", "GitHub Actions", "Docker", "Pest", "Maven", "JUnit", "Vercel", "Render"]),
 ]
 
-BOTONES = ["Demo", "Código", "Panel demo", "Telegram", "Web"]
+# Retraso del reflejo en segundos: en orden de izquierda a derecha para que recorra cada fila como una ola
+BOTONES = {"Demo": 0, "Web": 0, "Panel demo": .2, "Telegram": .4, "Código": .6}
 
 # Ancho estimado de cada letra a 13 px seminegrita (como en contacto.py); textLength corrige la diferencia real
 ANCHAS, ESTRECHAS = set("mwMW@"), set("iljt.·-r:, ")
@@ -236,15 +237,35 @@ def tarjeta_stack(etiqueta, nombres, alto):
     return marco(ANCHO_STACK, alto, cuerpo, f"{etiqueta}: {', '.join(nombres)}")
 
 
-def boton(texto):
+def boton(texto, retraso):
     alto = 40
     ancho = round(18 + ancho_texto(texto, 14) + 8 + 10 + 18)
+    r = (alto - 1) / 2
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{ancho}" height="{alto}" viewBox="0 0 {ancho} {alto}" role="img" aria-label="{escape(texto)}">
   <!-- Generado por scripts/tarjetas.py: no editar a mano -->
-  <defs><linearGradient id="fondo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14171e"/><stop offset="1" stop-color="#0c0e13"/></linearGradient></defs>
-  <rect x=".5" y=".5" width="{ancho - 1}" height="{alto - 1}" rx="{(alto - 1) / 2}" fill="url(#fondo)" stroke="#ffffff" stroke-opacity=".25"/>
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c2029"/><stop offset="1" stop-color="#0c0e13"/></linearGradient>
+    <linearGradient id="borde" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".7"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".18"/><stop offset="1" stop-color="#ffffff" stop-opacity=".45"/></linearGradient>
+    <linearGradient id="reflejo" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".28"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <radialGradient id="halo" cx=".5" cy="0" r=".9"><stop offset="0" stop-color="#ffffff" stop-opacity=".14"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+    <clipPath id="capsula"><rect x=".5" y=".5" width="{ancho - 1}" height="{alto - 1}" rx="{r}"/></clipPath>
+  </defs>
+  <style>
+    .reflejo {{ transform: translateX(-60px); animation: barrido 4.5s ease-in-out {retraso}s infinite; }}
+    .flecha {{ animation: empuje 4.5s ease-in-out {retraso}s infinite; }}
+    @keyframes barrido {{ 0% {{ transform: translateX(-60px); }} 30%, 100% {{ transform: translateX({ancho + 20}px); }} }}
+    @keyframes empuje {{ 0%, 12%, 34%, 100% {{ transform: translate(0, 0); }} 22% {{ transform: translate(2px, -2px); }} }}
+    @media (prefers-reduced-motion: reduce) {{ .reflejo {{ display: none; }} .flecha {{ animation: none; }} }}
+  </style>
+  <g clip-path="url(#capsula)">
+    <rect width="{ancho}" height="{alto}" fill="url(#fondo)"/>
+    <rect width="{ancho}" height="{alto}" fill="url(#halo)"/>
+    <g transform="skewX(-20)"><rect class="reflejo" x="0" y="0" width="40" height="{alto}" fill="url(#reflejo)"/></g>
+  </g>
+  <rect x=".5" y=".5" width="{ancho - 1}" height="{alto - 1}" rx="{r}" fill="none" stroke="url(#borde)"/>
+  <path d="M{r} 1.5H{ancho - r}" stroke="#ffffff" stroke-opacity=".35" stroke-linecap="round"/>
   <text x="18" y="25" font-family="{SANS}" font-size="14" font-weight="600" fill="#ffffff" textLength="{ancho_texto(texto, 14):.1f}" lengthAdjust="spacingAndGlyphs">{escape(texto)}</text>
-  <path d="M{ancho - 26} {alto / 2 + 4}l7-7m-5 0h5v5" fill="none" stroke="#8b95a7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="flecha" d="M{ancho - 26} {alto / 2 + 4}l7-7m-5 0h5v5" fill="none" stroke="#cbd2de" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
 """
 
@@ -267,5 +288,5 @@ if __name__ == "__main__":
     alto = max(alto_stack(nombres) for _, _, nombres in STACK)
     for clave, etiqueta, nombres in STACK:
         guardar(f"stack-{clave}.svg", tarjeta_stack(etiqueta, nombres, alto))
-    for texto in BOTONES:
-        guardar(f"boton-{texto.lower().replace('ó', 'o').replace(' ', '-')}.svg", boton(texto))
+    for texto, retraso in BOTONES.items():
+        guardar(f"boton-{texto.lower().replace('ó', 'o').replace(' ', '-')}.svg", boton(texto, retraso))
