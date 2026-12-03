@@ -1,7 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="90" height="40" viewBox="0 0 90 40" role="img" aria-label="Demo">
   <!-- Generado por scripts/tarjetas.py: no editar a mano -->
-  <defs><linearGradient id="fondo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14171e"/><stop offset="1" stop-color="#0c0e13"/></linearGradient></defs>
-  <rect x=".5" y=".5" width="89" height="39" rx="19.5" fill="url(#fondo)" stroke="#ffffff" stroke-opacity=".25"/>
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c2029"/><stop offset="1" stop-color="#0c0e13"/></linearGradient>
+    <linearGradient id="borde" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".7"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".18"/><stop offset="1" stop-color="#ffffff" stop-opacity=".45"/></linearGradient>
+    <linearGradient id="reflejo" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".28"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <radialGradient id="halo" cx=".5" cy="0" r=".9"><stop offset="0" stop-color="#ffffff" stop-opacity=".14"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+    <clipPath id="capsula"><rect x=".5" y=".5" width="89" height="39" rx="19.5"/></clipPath>
+  </defs>
+  <style>
+    .reflejo { transform: translateX(-60px); animation: barrido 4.5s ease-in-out 0s infinite; }
+    .flecha { animation: empuje 4.5s ease-in-out 0s infinite; }
+    @keyframes barrido { 0% { transform: translateX(-60px); } 30%, 100% { transform: translateX(110px); } }
+    @keyframes empuje { 0%, 12%, 34%, 100% { transform: translate(0, 0); } 22% { transform: translate(2px, -2px); } }
+    @media (prefers-reduced-motion: reduce) { .reflejo { display: none; } .flecha { animation: none; } }
+  </style>
+  <g clip-path="url(#capsula)">
+    <rect width="90" height="40" fill="url(#fondo)"/>
+    <rect width="90" height="40" fill="url(#halo)"/>
+    <g transform="skewX(-20)"><rect class="reflejo" x="0" y="0" width="40" height="40" fill="url(#reflejo)"/></g>
+  </g>
+  <rect x=".5" y=".5" width="89" height="39" rx="19.5" fill="none" stroke="url(#borde)"/>
+  <path d="M19.5 1.5H70.5" stroke="#ffffff" stroke-opacity=".35" stroke-linecap="round"/>
   <text x="18" y="25" font-family="'Outfit', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#ffffff" textLength="35.8" lengthAdjust="spacingAndGlyphs">Demo</text>
-  <path d="M64 24.0l7-7m-5 0h5v5" fill="none" stroke="#8b95a7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="flecha" d="M64 24.0l7-7m-5 0h5v5" fill="none" stroke="#cbd2de" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
