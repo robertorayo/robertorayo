@@ -50,18 +50,18 @@ T = {
 }
 
 PROYECTOS = [
-    ("distributech", "01 · B2B", "DistribuTech Pro", "distributech.png",
+    ("distributech", "DistribuTech Pro", "distributech.png",
      ["React", "TypeScript", "Supabase", "PostgreSQL · RLS"],
      "Plataforma B2B de cotizaciones con control de stock."),
-    ("agente-citas", "02 · IA", "Agente de citas con IA", "agente-citas.jpg",
+    ("agente-citas", "Agente de citas con IA", "agente-citas.jpg",
      ["Node.js", "TypeScript", "Laravel", "OpenAPI"],
      "Asistente para un centro médico ficticio que atiende por Telegram y por chat web. "
      "Consulta, reserva, cambia y cancela citas con herramientas: la IA propone y el paciente "
      "confirma con un botón. Si hace falta, pasa la conversación a una persona."),
-    ("portfolio", "03 · 3D", "Portfolio", "portfolio.jpg",
+    ("portfolio", "Portfolio", "portfolio.jpg",
      ["Three.js", "GSAP", "JavaScript"],
      "Web con carrusel 3D en Three.js, animaciones con GSAP y cristal líquido con filtros SVG."),
-    ("shenron", "04 · Narrativa", "Shenron", "shenron.jpg",
+    ("shenron", "Shenron", "shenron.jpg",
      ["Canvas", "Vercel Functions", "IA"],
      "Web narrativa guiada por el scroll con un oráculo con IA: el dragón responde a cada deseo con su propia voz."),
 ]
@@ -186,7 +186,7 @@ def marco(ancho, alto, cuerpo, titulo, extra_defs=""):
 """
 
 
-def tarjeta_proyecto(indice, clave, etiqueta, titulo, captura, tags, texto):
+def tarjeta_proyecto(indice, clave, titulo, captura, tags, texto):
     ancho, alto, borde = 1280, 460, 36
     foto_w, foto_h = 660, alto - 2 * borde
     foto_izquierda = indice % 2 == 0
@@ -204,18 +204,17 @@ def tarjeta_proyecto(indice, clave, etiqueta, titulo, captura, tags, texto):
     # Margen de 24 px porque el ancho es estimado y GitHub usa la fuente de respaldo
     lineas = partir(texto, 20, texto_w - 24)
     etiquetas, alto_etiquetas = capsulas(tags, texto_x, 0, texto_w)
-    bloque = 18 + 16 + 44 + 22 + alto_etiquetas + 26 + len(lineas) * 28
+    bloque = 44 + 22 + alto_etiquetas + 26 + len(lineas) * 28
     y = (alto - bloque) / 2
 
     cuerpo = (
         f'  <image x="{foto_x}" y="{borde}" width="{foto_w}" height="{foto_h}" preserveAspectRatio="xMidYMin slice" '
         f'clip-path="url(#foto)" href="data:{tipo};base64,{datos}"/>\n'
         f'  <rect x="{foto_x + .5}" y="{borde + .5}" width="{foto_w - 1}" height="{foto_h - 1}" rx="12" fill="none" stroke="#ffffff" stroke-opacity=".12"/>\n'
-        f'  <text x="{texto_x}" y="{y + 16}" class="mono" font-size="15" font-weight="600" letter-spacing="3.5" fill="#8b95a7">{escape(etiqueta.upper())}</text>\n'
-        f'  <text x="{texto_x}" y="{y + 70}" class="sans" font-size="40" font-weight="700" letter-spacing="-.5" fill="#ffffff">{escape(titulo)}</text>\n'
-        f'  <g transform="translate(0 {y + 100})">{etiquetas}</g>\n'
+        f'  <text x="{texto_x}" y="{y + 36}" class="sans" font-size="40" font-weight="700" letter-spacing="-.5" fill="#ffffff">{escape(titulo)}</text>\n'
+        f'  <g transform="translate(0 {y + 66})">{etiquetas}</g>\n'
     )
-    base = y + 100 + alto_etiquetas + 26
+    base = y + 66 + alto_etiquetas + 26
     for i, linea in enumerate(lineas):
         cuerpo += f'  <text x="{texto_x}" y="{base + 20 + i * 28}" class="sans" font-size="20" fill="#cbd2de">{escape(linea)}</text>\n'
 
