@@ -47,6 +47,7 @@ T = {
     "Docker": ("#2496ed", "docker"), "Pest": ("#f472b6", None),
     "Maven": ("#c71a36", "apachemaven"), "JUnit": ("#25a162", "junit5"),
     "Vercel": ("#ffffff", "vercel"), "Render": ("#ffffff", "render"),
+    "WebGL": ("#ffffff", "webgl"),
 }
 
 PROYECTOS = [
@@ -58,6 +59,10 @@ PROYECTOS = [
      "Asistente para un centro médico ficticio que atiende por Telegram y por chat web. "
      "Consulta, reserva, cambia y cancela citas con herramientas: la IA propone y el paciente "
      "confirma con un botón. Si hace falta, pasa la conversación a una persona."),
+    ("banos-celsius", "Baños Celsius", "banos-celsius.jpg",
+     ["WebGL", "GSAP", "JavaScript", "Vite"],
+     "Web de un baño de vapor y sauna de barrio en València, negocio ficticio, con logo e identidad propios: "
+     "agua en WebGL en la portada, el circuito de 4 a 90 grados contado con el scroll y reserva de franjas con aforo."),
     ("portfolio", "Portfolio", "portfolio.jpg",
      ["Three.js", "GSAP", "JavaScript"],
      "Web con carrusel 3D en Three.js, animaciones con GSAP y cristal líquido con filtros SVG."),
