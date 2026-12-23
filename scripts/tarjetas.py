@@ -61,7 +61,7 @@ PROYECTOS = [
      "confirma con un botón. Si hace falta, pasa la conversación a una persona."),
     ("studios-bz", "Studios BZ", "studios-bz.jpg",
      ["HTML5", "CSS", "JavaScript"],
-     "Web donde publico mis montajes de vídeo: un videoclip que se reproduce dentro de las letras BZ, "
+     "Web de Studios BZ, dedicada al montaje de vídeo: un videoclip que se reproduce dentro de las letras BZ, "
      "barras con la onda de la canción y cristal líquido con filtros SVG. Sin framework ni librerías."),
     ("banos-celsius", "Baños Celsius", "banos-celsius.jpg",
      ["WebGL", "GSAP", "JavaScript", "Vite"],
