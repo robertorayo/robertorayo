@@ -7,7 +7,6 @@
 <a href="https://distributech-pro.vercel.app"><img src="assets/proyecto-distributech.svg" alt="DistribuTech Pro. Plataforma B2B de cotizaciones con control de stock. Hecho con React, TypeScript, Supabase y PostgreSQL con RLS. Captura del panel de administración." width="100%"></a>
 
 <a href="https://distributech-pro.vercel.app"><img src="assets/boton-demo.svg" alt="Demo" height="40"></a>
-<a href="https://github.com/robertorayo/DistribuTech-Pro"><img src="assets/boton-codigo.svg" alt="Código" height="40"></a>
 
 <br>
 
@@ -16,7 +15,6 @@
 <a href="https://agente-citas-telegram.onrender.com"><img src="assets/boton-demo.svg" alt="Demo" height="40"></a>
 <a href="https://agente-citas-telegram.onrender.com/panel/?demo"><img src="assets/boton-panel-demo.svg" alt="Panel (demo)" height="40"></a>
 <a href="https://t.me/turnos_demobot"><img src="assets/boton-telegram.svg" alt="Telegram" height="40"></a>
-<a href="https://github.com/robertorayo/agente-citas-telegram"><img src="assets/boton-codigo.svg" alt="Código" height="40"></a>
 
 <br>
 
