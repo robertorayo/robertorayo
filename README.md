@@ -18,7 +18,7 @@
 
 <br>
 
-<a href="https://studios-bz.pages.dev"><img src="assets/proyecto-studios-bz.svg" alt="Studios BZ, Los Verdaderos Montajes. Web donde publico mis montajes de vídeo: un videoclip que se reproduce dentro de las letras BZ, barras con la onda de la canción y cristal líquido con filtros SVG. Sin framework ni librerías. Hecho con HTML5, CSS y JavaScript. Captura de la portada, partida en blanco y negro por una diagonal, con las letras BZ y el titular «Los verdaderos montajes»." width="100%"></a>
+<a href="https://studios-bz.pages.dev"><img src="assets/proyecto-studios-bz.svg" alt="Studios BZ, Los Verdaderos Montajes. Web de Studios BZ, dedicada al montaje de vídeo: un videoclip que se reproduce dentro de las letras BZ, barras con la onda de la canción y cristal líquido con filtros SVG. Sin framework ni librerías. Hecho con HTML5, CSS y JavaScript. Captura de la portada, partida en blanco y negro por una diagonal, con las letras BZ y el titular «Los verdaderos montajes»." width="100%"></a>
 
 <a href="https://studios-bz.pages.dev"><img src="assets/boton-web.svg" alt="Web" height="40"></a>
 
