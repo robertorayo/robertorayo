@@ -59,6 +59,10 @@ PROYECTOS = [
      "Asistente para un centro médico ficticio que atiende por Telegram y por chat web. "
      "Consulta, reserva, cambia y cancela citas con herramientas: la IA propone y el paciente "
      "confirma con un botón. Si hace falta, pasa la conversación a una persona."),
+    ("studios-bz", "Studios BZ", "studios-bz.jpg",
+     ["HTML5", "CSS", "JavaScript"],
+     "Web donde publico mis montajes de vídeo: un videoclip que se reproduce dentro de las letras BZ, "
+     "barras con la onda de la canción y cristal líquido con filtros SVG. Sin framework ni librerías."),
     ("banos-celsius", "Baños Celsius", "banos-celsius.jpg",
      ["WebGL", "GSAP", "JavaScript", "Vite"],
      "Web de un baño de vapor y sauna de barrio en València, negocio ficticio, con logo e identidad propios: "
