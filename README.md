@@ -18,6 +18,12 @@
 
 <br>
 
+<a href="https://studios-bz.pages.dev"><img src="assets/proyecto-studios-bz.svg" alt="Studios BZ, Los Verdaderos Montajes. Web donde publico mis montajes de vídeo: un videoclip que se reproduce dentro de las letras BZ, barras con la onda de la canción y cristal líquido con filtros SVG. Sin framework ni librerías. Hecho con HTML5, CSS y JavaScript. Captura de la portada, partida en blanco y negro por una diagonal, con las letras BZ y el titular «Los verdaderos montajes»." width="100%"></a>
+
+<a href="https://studios-bz.pages.dev"><img src="assets/boton-web.svg" alt="Web" height="40"></a>
+
+<br>
+
 <a href="https://banos-celsius.vercel.app"><img src="assets/proyecto-banos-celsius.svg" alt="Baños Celsius. Web de un baño de vapor y sauna de barrio en València, negocio ficticio, con logo e identidad propios: agua en WebGL en la portada, el circuito de 4 a 90 grados contado con el scroll y reserva de franjas con aforo. Hecho con WebGL, GSAP, JavaScript y Vite. Captura de la portada, con el agua en movimiento, el símbolo del grado medio sumergido y el titular «De 4 a 90 grados»." width="100%"></a>
 
 <a href="https://banos-celsius.vercel.app"><img src="assets/boton-web.svg" alt="Web" height="40"></a>
